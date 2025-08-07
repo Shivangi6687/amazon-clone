@@ -1,0 +1,308 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    /* to make sure that order are included in the size of content */
+    box-sizing: border-box;
+}
+.navbar {
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+     justify-content: flex-start;
+    gap: 30px;
+     
+   
+}
+.nav-logo {
+    height: 100%;
+    width: 113px;
+    display: flex;
+    align-items: center;
+    padding: 10px 8px;
+    
+}
+.logo{
+    background-image: url("amazonlogo.png");
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+.border{
+    border: 1.5px solid transparent;
+}
+.border:hover{
+    border: 1.5px solid white;
+}
+/* box2 */
+.add-first{
+   color: #CCCCCC;
+   font-size: 0.95rem;
+   margin-left: 18px;
+   margin-top: 5px;
+
+}
+.add-second{
+   color:#FFFFFF;
+   font-size: 1.2rem;
+   margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+/* box 3 */
+
+.nav-search{
+    display: flex;
+    height: 40px;
+    width: 50%;
+    background-color: rgb(270, 158, 4);
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 15px;
+
+}
+.search-select{
+  background-color: #E6E6E6;
+  width: 45px;
+  text-align: center;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  border: none;
+}
+.search-input{
+    width: 100%;
+   padding: 7px 1px 10px 0px;
+   font-size: 18px;
+   border: none;
+
+}
+.search-icon{
+    width: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #0f1111;
+    font-size: 20px;
+}
+
+/* box 4 */
+.nav-lang{
+    display: flex;
+    justify-content: center;
+    color: #FFFFFF;
+}
+.flag-icon {
+    height: 14px;
+    width: auto;
+    object-fit: cover;
+    
+}
+.lang-options{
+    /* margin: 31px 0px 0px 1px; */
+    font-size: 10px;
+   
+}
+
+
+
+/* Box5 */
+
+.account{
+    display: flex;
+    color: #FFFFFF;
+}
+.hello{
+    
+    font-size: 14px;
+}
+.Accountlist{
+  
+    font-size: 16px;
+    font-weight: 600;
+}
+.list-select{
+    margin-left: 3px;
+}
+
+/* box6 */
+.Returns-order{
+    width: 80px;
+    color: #FFFFFF;
+   
+}
+.returns{
+    font-size: 14px;
+}
+.orders{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* box7 */
+.cart{
+   
+    display: flex;
+    font-size: 20px;
+}
+
+/* panel */
+.pannel{
+    height: 39px;
+    background-color: #222f3d;
+    font-size: 18px;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.panel-options{
+    display: flex;
+    margin-left: 30px;
+     width: 92%;
+    gap: 20px;
+    
+}
+/* hero-section */
+.hero-section{
+    background-image: url("hero.png");
+    background-size: cover;
+    height:400px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    /* margin-bottom: 25px; */
+
+}
+/* hero message */
+.hero-message{
+    height: 40px;
+    width: 80%;
+    background-color: #F5F6F6;
+    color: #0f1111;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 4px;
+}
+/* shop-section */
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    /* background-color: #fd6d06; */
+    background: linear-gradient(to bottom, #fd6d06 0%, #f0f2f2 10%, #f0f2f2 100%);
+}
+.box {
+    height: 420px;
+    width: 23%;
+    
+    padding-bottom: 15px;
+    padding-top: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: white;
+    margin-top: 15px;
+}
+
+.box-img{
+    height: 310px;
+    margin-top: 15px;
+    background-size: cover;
+}
+
+.box-heading{
+    height: 48px;
+    font-size: 21px;
+    font-weight: 800;
+}
+.box-bottom{
+    height: 17px;
+    color: #2162A1;
+    font-size: 13px;
+    margin-top: 15px;
+    font-weight: 520;
+}
+.box-img4part {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+    height: 310px;
+}
+.box-img-part {
+    width: 48%;
+    height: 48%;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+/* footer */
+footer{
+    margin-top: 25px;
+}
+.foot-panel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+.foot-panel2{
+    background-color: #222f3d;
+    color: white;
+    height: 360px;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 25px;
+}
+ul a{
+    display: block;
+    font-size: 14px;
+    margin-top: 15px;
+    color: #dddddd;
+}
+.foot-panel3{
+    background-color: #222f3d;
+    color: white;
+    border-top: 0.5px solid white;
+    height:55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    background-image: url("amazonlogo.png");
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+.foot-panel4{
+    background-color: #0f1111;
+    color: white;
+    height: 80px;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    font-size: 14px;
+    text-align: center;
+}
+.pages{
+    padding-top: 15px;
+}
+.copyright{
+    
+    padding-top: 5px;
+}
